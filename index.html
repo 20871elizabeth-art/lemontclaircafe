@@ -1,1 +1,375 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Montclair Café — L'art de Vivre | Yogyakarta</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* --- Team section additions --- */
+    .team-grid { display:flex; flex-wrap:wrap; justify-content:center; gap:24px; }
+    .team-card { width:100%; max-width:380px; background:var(--surface-container-low); border-radius:var(--radius-2xl); overflow:hidden; box-shadow:var(--shadow-xl); border:1px solid rgba(217,193,193,.4); display:flex; flex-direction:column; }
+    @media (min-width:640px)  { .team-card { width:calc(50% - 12px); } }
+    @media (min-width:1024px) { .team-card { width:calc(33.333% - 16px); } }
+    .team-photo { position:relative; aspect-ratio:1/1; overflow:hidden; background:var(--surface-dim); }
+    .team-photo img { width:100%; height:100%; object-fit:cover; transition:transform .5s ease; }
+    .team-card:hover .team-photo img { transform:scale(1.05); }
+    .team-body { padding:24px; flex:1; text-align:center; }
+    .team-role { display:block; font-size:11px; letter-spacing:.12em; font-weight:700; text-transform:uppercase; color:var(--secondary); margin-bottom:4px; }
+    .team-name { font-family:var(--font-serif); font-size:20px; line-height:28px; font-weight:700; color:var(--primary); margin-bottom:8px; }
+    .team-desc { font-size:14px; line-height:22px; color:var(--on-surface-variant); }
+  </style>
+</head>
+<body>
 
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="index.html" class="brand-name">Le Montclair Café</a>
+        <span class="brand-tag">Est. Yogyakarta — L'art de Vivre</span>
+      </div>
+      <nav class="site-nav">
+        <a href="index.html" class="nav-link active">Beranda</a>
+        <a href="menu.html" class="nav-link">Menu &amp; Galeri</a>
+        <a href="testimoni.html" class="nav-link">Testimoni</a>
+        <a href="lokasi.html" class="nav-link">Lokasi &amp; Kontak</a>
+      </nav>
+      <div class="header-actions">
+        <a href="reservasi.html" class="btn btn-primary">
+          <span>Artistry on plate</span>
+          <span class="material-symbols-outlined icon-sm">restaurant_menu</span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle navigation">
+          <span class="material-symbols-outlined icon-lg">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero bg-polka">
+      <div class="hero-inner">
+        <div class="hero-badge">
+          <span class="material-symbols-outlined icon-sm icon-fill" style="color:var(--tertiary-fixed);">auto_awesome</span>
+          <span>Haute Pâtisserie &amp; Café Salon</span>
+        </div>
+        <h1>Welcome to<br>Le Montclair Café</h1>
+        <p class="hero-sub">
+          <span class="tagline">Ruang Tenang di Tengah Hari yang Sibuk</span>
+          Enter the rhythm, embrace the elegance, and remineralize your day. Temukan keanggunan di setiap tegukan kopi artisan dan sajian manis khas tradisi bistro Prancis kami.
+        </p>
+        <div class="hero-cta">
+          <a href="#about" class="btn btn-primary btn-lg">About Us</a>
+          <a href="#menu" class="btn btn-light btn-lg">Main Menu</a>
+        </div>
+        <div class="hero-dots" aria-label="Hero carousel pagination">
+          <span class="active"></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BISTRO TILE BACKDROP ============ -->
+    <div class="bg-tile">
+
+      <!-- ============ ABOUT US ============ -->
+      <div class="container section" id="about">
+        <div class="section-head">
+          <span class="eyebrow">L'HISTOIRE &amp; PHILOSOPHIE</span>
+          <h2>About Us</h2>
+          <div class="divider"></div>
+        </div>
+        <div class="grid grid-12" style="gap:32px; align-items:center;">
+          <div class="span-6">
+            <div class="about-card">
+              <div>
+                <div class="about-head">
+                  <span class="material-symbols-outlined icon-fill">local_cafe</span>
+                  <span class="title-md">Seni Menikmati Hidup</span>
+                </div>
+                <p class="about-text">
+                  Le Montclair Café lahir dari sebuah visi untuk menghadirkan <strong>"L'art de Vivre"</strong> — seni menikmati hidup dengan elegansi. Terinspirasi dari kemewahan klasik Prancis, Le Montclair memadukan nuansa maroon yang sophisticated dengan dark green yang timeless, menciptakan atmosfer yang eksklusif, fancy, dan penuh karakter. Setiap sudut dirancang dengan sentuhan <em>élégance et raffinement</em> (keanggunan dan kemewahan), menjadikan Le Montclair lebih dari sekadar café, melainkan sebuah destination de prestige bagi mereka yang menghargai cita rasa, estetika, dan pengalaman yang istimewa.
+                </p>
+              </div>
+              <div class="about-foot">
+                <div>
+                  <p class="name">Le Montclair</p>
+                  <p class="role">Yogyakarta Salon de Thé</p>
+                </div>
+                <div class="stars-row">
+                  <span class="material-symbols-outlined">star</span>
+                  <span class="material-symbols-outlined">star</span>
+                  <span class="material-symbols-outlined">star</span>
+                  <span class="material-symbols-outlined">star</span>
+                  <span class="material-symbols-outlined">star</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="span-6">
+            <div class="about-image-wrap">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdOodFPCEwe6p1PSJLyrD-5ydmQ0IxnuZ7Ap5owPV5pMg_TQOQ8U7tNXRhwfdlWiemJsuHEGzbFKNAvCAJH6eRpXEbmjRNx-YSbIR9ZbXJBSY1vl-zh8NfDTbSWRNrS5FGS4afcWY-xSqTkg5VcZT85Tkq4hiCZoT9_TXnewKAq2G-BfYr_V2BUrSJmqevbYqwtEQdCRiF-TQ2WC_pCxzMuNe04nRz6JM5b3eW5Dg7XTt31Ju33wq5" alt="Exterior Le Montclair Café">
+              <div class="about-image-overlay"></div>
+              <div class="about-image-caption">
+                <span>Facade &amp; Salon Extérieur</span>
+                <span class="pill">Prawirotaman, Yogyakarta</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============ TEAM ============ -->
+      <div class="container section" id="team">
+        <div class="section-head">
+          <span class="eyebrow">L'ÉQUIPE DE LA MAISON</span>
+          <h2>The Hands Behind Le Montclair</h2>
+          <div class="divider"></div>
+          <p class="lead">Where flavour, atmosphere, and refined hospitality come together.</p>
+        </div>
+        <div class="team-grid">
+          <div class="team-card">
+            <div class="team-photo">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBONMwKjwgFPFFeT1gZYX2rnaARHeQA_n27yy40R-eqJ27kfpPtFgVw4mXo-XL4jJE09doNFnm735RiXEFEFrmEEbQCNrU6ud_Ylx3na0hI8Bsq--D2NhI_lE1B0GnZfe7IIju7I8BcmGxjpebfiQbTNaYXQwX3YRzlExvm1udXjYf-55B2a8EgRyz4MxXbPgdTb80I-HO1MkACjNUlhC4KVxfgsmsRYaBYcKh653ak2jmlFcVXST6y" alt="Elizabeth Vania Ivon Febriani - Owner">
+            </div>
+            <div class="team-body">
+              <span class="team-role">Owner</span>
+              <h3 class="team-name">Elizabeth Vania Ivon Febriani</h3>
+              <p class="team-desc">Bringing timeless French elegance together with the unhurried warmth of Yogyakarta.</p>
+            </div>
+          </div>
+          <div class="team-card">
+            <div class="team-photo">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3NH5KDaufbAefyp3OXl5MqvXru5-FVShlsiWyeKmKRVRML8hSLsLiAO05QlNRFSxZm6lLRsk2dVUKY_M4lkw3eRs7q7cd3QJjlQn8_1AV7LLzN5TVtNORgyXasFDlFJixKv3i3n8SYN87vCeKbLL4qs5L4XQHwU0rqhoz0LXoUdQrq1xlTrkNjCkduPpMW6mBaBrOlC3_Xa73RYfLKBzjEYavgckELKwr4LqVb3bjV8h7d6MLu3LG" alt="Ruth Mathilda Christania - General Manager">
+            </div>
+            <div class="team-body">
+              <span class="team-role">General Manager</span>
+              <h3 class="team-name">Ruth Mathilda Christania</h3>
+              <p class="team-desc">Guiding daily hospitality with quiet precision, poise, and genuine warmth.</p>
+            </div>
+          </div>
+          <div class="team-card">
+            <div class="team-photo">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOC7Jr91_lgd5W-NcZ4qFlVnhTw-5Syf4nvbtT2SwenzadGPfOn5yqOc1CkSnGVZc8D0gq1TbJHAxBI14pY4izFqWDiAlppFprxYFKmltTFvguy4ODq_gjCj4fEieQeYQ_VAFLfesJ5L5B2uh5hbYb9IfVcMHby7wLewRxomqh57Y09xUcyMrZN3Tdy-yMKhYNa2Lsob6C23FF606HM_CAWzyBAV8GwJCVn09qWJX35iQccjUnpZPv" alt="GRACE ELDALYN REYNITA KESAULIJA - General Manager">
+            </div>
+            <div class="team-body">
+              <span class="team-role">Marketing & Brand Director</span>
+              <h3 class="team-name">GRACE ELDALYN REYNITA KESAULIJA</h3>
+              <p class="team-desc">Weaving story, visual poise, and atmosphere into every guest moment.</p>
+            </div>
+          </div>
+          <div class="team-card">
+            <div class="team-photo">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0zyziBKg4mk528x_5m8ga359QyrSX_OJhYxBsroAoXviDsaPG5fh99AdROP7aA3kt8unvR_UYXMnfQZC2U1In1tDqLqiTHUq9xoZk90Lx1l1pEYWcQuMC2FBMsXn9WF1Myq52gL4bBSu73O7YQlZ4DWY4AdGmyYD2N84ACxliiYTEN0qHyfgZ7G8DE1BKI-I7B-8lHy2SrSB6np_tny2AzY2nx2RN-OlPCHHkAF0bZfKk_m9cUoSL">
+            </div>
+            <div class="team-body">
+              <span class="team-role"> Interior Architect & Designer</span>
+              <h3 class="team-name">HOLUNYA AUGRETASIA</h3>
+              <p class="team-desc">Crafting timeless vintage interiors with warm wood, brass accents, and soft light.</p>
+            </div>
+          </div>
+          <div class="team-card">
+            <div class="team-photo">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBS-JbOFggz2cS9iM_UzGfCQUtuNReqDm6DWaCWBThr2nP87ey-7xreRD2DolRhxiIqLvgaMqHFcfRysxevjJU7YDRtmNFanoGynkrBSBzlsISK7cqPpxuabjy4owiunUXLm9OGHIjWihrCh7Gc4lWxws-oLxXTHQWENNX4qIZxAqVldc2SkdQPUPbwb8tzQu6MHrePwJL5ITEmVoxuhwq70HeZiCaLEqc-ZEVjNw4gTFzAmZjWFeX0" alt="DANIELLA VIONNA GRACIA NATONIS-Finance Director">
+            </div>
+            <div class="team-body">
+              <span class="team-role">Finance Director</span>
+              <h3 class="team-name">DANIELLA VIONNA GRACIA NATONIS</h3>
+              <p class="team-desc">Sustaining long-term vision and operational grace with quiet, measured precision.</p>
+            </div>
+          </div>
+          <!-- Tambahkan kartu ke-3 (Camille Laurent) di sini bila sudah lengkap -->
+        </div>
+      </div>
+
+      <!-- ============ MENU FAVORIT ============ -->
+      <div class="container section" id="menu">
+        <div class="section-head">
+          <span class="eyebrow">SPÉCIALITÉS DE LA MAISON</span>
+          <h2>Menu Favorit</h2>
+          <div class="divider"></div>
+          <p class="lead">Koleksi pastry artisanal, racikan signature cocktail, dan kreasi manis terbaik hasil tangan mahir koki kami.</p>
+        </div>
+
+        <div class="grid grid-12" style="gap:24px;">
+          <div class="span-7">
+            <div class="menu-card">
+              <div class="img-wrap">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAadO7WRQ6mVwM2FY4BboVvCb58s5Uk2oVpuexalqiKvv2LudiiIkzgoFvawYfRm924XDaH_brGJn5Sk_hw4WzouVSlc2raRNTnIvdU_uIZVRv3IVmrwRUAw28J-37ukY7KK2M-wwk_XgOJZKcGQgsTg7DDHPX0QOKERKG-4ZBt0Th45SMq-kjjf4U18CqJ0_1HFBsXk9w5xFK5RMr05vo6EqJq_oF6N1uwbXV5U-al2Bi_nr9W_jQT" alt="Croissant">
+                <span class="img-badge img-badge-left img-badge-primary">Viennoiserie</span>
+                <span class="img-badge img-badge-right img-badge-price">IDR 48K</span>
+              </div>
+              <div class="menu-card-body">
+                <div>
+                  <h3>Croissant au Beurre d'Isigny</h3>
+                  <p>Kerenyahan sempurna dari mentega AOP Prancis berkualitas tinggi dengan rongga sarang lebah yang ringan dan aroma butter yang harum.</p>
+                </div>
+                <div class="menu-card-foot">
+                  <span class="tag">
+                    <span class="material-symbols-outlined">check_circle</span>
+                    Freshly Baked Daily
+                  </span>
+                  <span class="price-note">Tersedia 08.00 - Habis</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="span-5">
+            <div class="menu-card">
+              <div class="img-wrap">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVygrjxlE59ooYxpxBuctuTqS5lzyTHOnPAnJx86y1EXHgVUEDZaJN1pFEf5si5K-HuUMsA2njyYQ_WfoMk1xk7RbHYOAHtNaIHz98vbZophmC4vXr_Wyzqje5917JzmjeMSumh5SUoSziWAF95gs6c-ymGDMx1Ojmkxi71IWRFKdk3EIno9H6WB8HszNUtoQ35cHlDDtM-Cd9mtJve-Vr8myct_VOirpA1cHZc9FfgCXue_4zAxLL" alt="Signature Drinks">
+                <span class="img-badge img-badge-left img-badge-secondary">Signature Drinks</span>
+                <span class="img-badge img-badge-right img-badge-price">IDR 65K</span>
+              </div>
+              <div class="menu-card-body">
+                <div>
+                  <h3>Elixir de Montclair &amp; Spritz</h3>
+                  <p>Kombinasi botani menyegarkan, ekstrak buah markisa, citrus zesty, dan sentuhan cold brew aromatik untuk sore hari yang rileks.</p>
+                </div>
+                <div class="menu-card-foot">
+                  <span class="tag">
+                    <span class="material-symbols-outlined">local_bar</span>
+                    Artisan Blend
+                  </span>
+                  <span class="price-note">Non-Alcoholic Available</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="span-12">
+            <div class="menu-card menu-card-wide">
+              <div class="img-wrap">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAunQ6R5O6lg1fiLT08PQvsUt4cdUoOXLpCrAbCz32N_EhEzH21ZxtOkOzcBArOj69D6gc2_uDm4xDT7Yseb80qxzT9DD6jeevlcHOTusrIXX8fJEW4DYxURetK9mYf8ZTtQRw6OwiXGMuMrJjSwxcdkXGz0IlQLSFs4xtaQle75Uwjr5x_I1GtD51j-rEBX3LbgH1oG5bTKSFpoF0Ko4p-swXJ-e38SfASpAzQIR6frlAkYDiBff4L" alt="Macarons">
+                <span class="img-badge img-badge-left img-badge-primary">Haute Pâtisserie</span>
+              </div>
+              <div class="body">
+                <div>
+                  <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:8px;">
+                    <span class="eyebrow" style="color:var(--secondary); margin:0;">Sélection Douceur</span>
+                    <span class="price">IDR 125K / Set</span>
+                  </div>
+                  <h3>Artisan Macarons &amp; Petit Fours</h3>
+                  <p style="color:var(--on-surface-variant); font-size:14px; line-height:22px;">Deretan macaron dengan cangkang renyah berpadu ganache lembut dalam varian rasa Raspberry Rose, Dark Velvet Cacao, Pistachio di Bronte, serta Salted Caramel Breton.</p>
+                </div>
+                <div class="foot">
+                  <span>Kotak kemasan mewah tersedia</span>
+                  <button>Pesan Set <span class="material-symbols-outlined icon-sm">arrow_forward</span></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============ FIND US ============ -->
+      <div class="container section" id="find-us">
+        <div class="section-head">
+          <span class="eyebrow">VISITEZ-NOUS</span>
+          <h2>Find Us &amp; Visit</h2>
+          <div class="divider"></div>
+          <p class="lead">Kunjungi salon café kami di jantung kawasan artistik Prawirotaman, Yogyakarta.</p>
+        </div>
+
+        <div class="grid grid-12" style="gap:32px; align-items:start;">
+          <div class="span-6">
+            <div class="info-card">
+              <h3>
+                <span class="material-symbols-outlined">storefront</span>
+                Informasi &amp; Lokasi
+              </h3>
+              <dl class="info-list">
+                <div class="info-row"><dt>Nama</dt><dd>Le Montclair Café</dd></div>
+                <div class="info-row"><dt>Alamat</dt><dd>Jl. Prawirotaman No. 28, Yogyakarta, DI Yogyakarta</dd></div>
+                <div class="info-row"><dt>Patokan</dt><dd>Dekat Tugu dan deretan toko bunga.</dd></div>
+                <div class="info-row"><dt>Konsep</dt><dd>Bangunan vintage, elegan, fancy, dan old money.</dd></div>
+                <div class="info-row"><dt>Tagline</dt><dd class="italic">"A Little Escape from the Ordinary."</dd></div>
+                <div class="info-row"><dt>Jam Operasional</dt><dd>Senin - Minggu, 08.00 - 21.00 WIB</dd></div>
+                <div class="info-row"><dt>Instagram</dt><dd class="strong">@lemontclair.cafe</dd></div>
+              </dl>
+              <div class="info-cta">
+                <a href="https://wa.me/6281234567890" class="btn btn-primary" target="_blank" rel="noopener">
+                  <span class="material-symbols-outlined icon-sm icon-fill">chat</span>
+                  Reservasi Meja via WhatsApp
+                </a>
+              </div>
+            </div>
+
+            <div class="info-mini" style="margin-top:24px;">
+              <div>
+                <h4>Le Montclair Café</h4>
+                <p>Jl. Prawirotaman No. 28, Yogyakarta</p>
+                <p class="hours">Jam Buka: 08.00 - 21.00 WIB setiap hari</p>
+              </div>
+              <div class="icon-circle">
+                <span class="material-symbols-outlined icon-lg">schedule</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="span-6">
+            <div class="map-card">
+              <svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" fill="none">
+                <rect fill="#505e3e" width="600" height="600"/>
+                <path d="M-20 120 L620 180" stroke="#bccca5" stroke-linecap="round" stroke-width="28"/>
+                <path d="M-40 320 L640 280" stroke="#bccca5" stroke-linecap="round" stroke-width="34"/>
+                <path d="M-10 490 L620 460" stroke="#bccca5" stroke-linecap="round" stroke-width="24"/>
+                <path d="M120 -20 L180 620" stroke="#bccca5" stroke-linecap="round" stroke-width="26"/>
+                <path d="M340 -40 L310 640" stroke="#bccca5" stroke-linecap="round" stroke-width="36"/>
+                <path d="M490 -10 L520 620" stroke="#bccca5" stroke-linecap="round" stroke-width="22"/>
+                <path d="M140 140 L320 300 L500 480" stroke="#d7e9bf" stroke-linecap="round" stroke-width="16"/>
+                <path d="M480 80 L320 280 L160 480" stroke="#d7e9bf" stroke-linecap="round" stroke-width="14"/>
+                <path d="M80 340 L300 490" stroke="#d7e9bf" stroke-linecap="round" stroke-width="12"/>
+                <path d="M300 120 L480 260" stroke="#d7e9bf" stroke-linecap="round" stroke-width="12"/>
+                <rect fill="#445133" height="90" opacity="0.6" rx="6" width="70" x="50" y="200"/>
+                <rect fill="#445133" height="80" opacity="0.6" rx="8" width="100" x="200" y="50"/>
+                <rect fill="#445133" height="70" opacity="0.6" rx="8" width="100" x="360" y="190"/>
+                <rect fill="#445133" height="95" opacity="0.6" rx="8" width="85" x="200" y="350"/>
+                <rect fill="#445133" height="120" opacity="0.6" rx="8" width="110" x="360" y="320"/>
+              </svg>
+              <div class="map-pin-wrap">
+                <div class="map-pin">
+                  <span class="material-symbols-outlined icon-lg icon-fill">location_on</span>
+                  <span class="map-pin-shadow"></span>
+                </div>
+                <div class="map-pin-card">
+                  <h4>Le Montclair Café</h4>
+                  <p>Jl. Prawirotaman No. 28</p>
+                  <span>Prawirotaman, Yogyakarta</span>
+                </div>
+              </div>
+              <div class="map-zoom">
+                <span class="material-symbols-outlined">explore</span>
+                Yogyakarta
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <h2>Le Montclair Café</h2>
+        <p>© 2024 Le Montclair Café. L'art de Vivre — seni menikmati hidup dengan elegansi. All rights reserved.</p>
+      </div>
+      <div class="footer-links">
+        <a href="lokasi.html">Jl. Prawirotaman No. 28, Yogyakarta</a>
+        <span>Jam: 08.00 - 21.00 WIB</span>
+        <a href="https://wa.me/6281234567890">WhatsApp: +62 812-3456-7890</a>
+        <a href="https://instagram.com/lemontclair.cafe" class="highlight" target="_blank" rel="noopener">Instagram: @lemontclair.cafe</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

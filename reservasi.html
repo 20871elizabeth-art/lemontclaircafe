@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservasi Meja &amp; Private Dining | Le Montclair Café</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-ticking">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="index.html" class="brand-name">Le Montclair Café</a>
+      </div>
+      <nav class="site-nav">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="menu.html" class="nav-link">Menu &amp; Galeri</a>
+        <a href="testimoni.html" class="nav-link">Testimoni</a>
+        <a href="lokasi.html" class="nav-link">Lokasi &amp; Kontak</a>
+      </nav>
+      <div class="header-actions">
+        <a href="reservasi.html" class="btn btn-primary">
+          <span>Artistry on plate</span>
+          <span class="material-symbols-outlined icon-sm">restaurant_menu</span>
+        </a>
+        <button class="menu-toggle"><span class="material-symbols-outlined icon-lg">menu</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="flex:1; padding:40px 24px;">
+
+    <!-- Hero -->
+    <div class="reservasi-hero">
+      <div class="badge">
+        <span class="material-symbols-outlined icon-sm">restaurant</span>
+        <span>Réservation Exclusive</span>
+      </div>
+      <h1>Reservasi Meja &amp; Private Dining</h1>
+      <p>Amankan meja terbaik Anda untuk pertemuan santai, jamuan teh sore (<em>Salon du Thé</em>), makan malam intim, maupun perayaan privat istimewa bersama kerabat tercinta di Le Montclair Café.</p>
+      <div class="divider">
+        <span class="line"></span>
+        <span class="material-symbols-outlined">local_cafe</span>
+        <span class="line"></span>
+      </div>
+    </div>
+
+    <!-- Reservation Grid -->
+    <div class="reservasi-grid" id="reservasi">
+
+      <!-- Left: Visual Showcase -->
+      <div class="showcase">
+        <div class="showcase-card">
+          <div class="showcase-image">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnW5DHJdYtG-UaUI2ieRY-rtlLCm5jC-Of2UUcS8twAP-1-2J2tZW-4IZLA0TPCBZalA5vWmLtxSh8owZtI6xB7Loyatyz9kejgRLugTpla1y8x-UtWDJflWIfDjMK2azxE9qqRhI_qSjZ873vFSGIyzD9glbm-9h6GnowJOcIYioR8gkQrmQkE1pBHI3gD8KABvcuWofcRkn_PS4Epqh1OJAf2MMKEzdKwo1vmIyIjYe2VS-U6x8J" alt="Dining Room">
+            <div class="overlay"><span>L'art de la Table</span></div>
+          </div>
+          <h2>
+            <span class="material-symbols-outlined">verified</span>
+            Pengalaman Dining Penuh Pesona
+          </h2>
+          <p>Setiap sudut Le Montclair dirancang untuk menghadirkan kenyamanan aristokratik yang hangat. Dari denting cangkir porselen hingga aroma sourdough hangat langsung dari oven batu kami.</p>
+
+          <div class="session-indicators">
+            <div class="item">
+              <span class="material-symbols-outlined">nest_clock_farsight_analog</span>
+              <span><strong>08:00 - 11:00:</strong> Petit Déjeuner</span>
+            </div>
+            <div class="item">
+              <span class="material-symbols-outlined">lunch_dining</span>
+              <span><strong>11:30 - 14:00:</strong> Déjeuner</span>
+            </div>
+            <div class="item">
+              <span class="material-symbols-outlined">bakery_dining</span>
+              <span><strong>14:30 - 17:30:</strong> Salon du Thé</span>
+            </div>
+            <div class="item">
+              <span class="material-symbols-outlined">dinner_dining</span>
+              <span><strong>18:00 - 21:00:</strong> Le Dîner</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="salon-card">
+          <div class="inner">
+            <div class="icon">
+              <span class="material-symbols-outlined icon-lg">wine_bar</span>
+            </div>
+            <div>
+              <h3>Salon Privé &amp; Pertemuan Eksklusif</h3>
+              <p>Tersedia ruang privat berpintu ganda dengan audio mandiri dan pelayan pribadi untuk pertemuan bisnis atau perayaan hingga 18 orang.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="reservasi-form-card">
+        <form onsubmit="event.preventDefault(); alert('Merci! Reservasi Anda telah tercatat. Tim concierge Le Montclair Café akan mengonfirmasi via WhatsApp dalam 1-2 jam.');">
+
+          <!-- Step 1 -->
+          <div class="form-step">
+            <div class="head">
+              <span class="num">1</span>
+              <h3>Data Tamu</h3>
+            </div>
+            <div class="form-row cols-2">
+              <div class="form-group" style="grid-column:1 / -1;">
+                <label for="fullName">Nama Lengkap</label>
+                <input type="text" id="fullName" class="form-control" placeholder="Contoh: Madame Valerie Rousseau" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Alamat Email</label>
+                <input type="email" id="email" class="form-control" placeholder="valerie@domain.com" required>
+              </div>
+              <div class="form-group">
+                <label for="whatsapp">Nomor WhatsApp Aktif</label>
+                <input type="tel" id="whatsapp" class="form-control" placeholder="+62 812-3456-7890" required>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="form-step">
+            <div class="head">
+              <span class="num">2</span>
+              <h3>Detail Reservasi</h3>
+            </div>
+
+            <div class="form-group" style="margin-bottom:16px;">
+              <label>Jumlah Tamu</label>
+              <div class="radio-group">
+                <label class="radio-card">
+                  <input type="radio" name="guestCount" value="1-2" checked>
+                  <div class="box">
+                    <div class="title">1-2 Orang</div>
+                    <div class="sub">Table Intime</div>
+                  </div>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="guestCount" value="3-4">
+                  <div class="box">
+                    <div class="title">3-4 Orang</div>
+                    <div class="sub">Bistro Standard</div>
+                  </div>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="guestCount" value="5-8">
+                  <div class="box">
+                    <div class="title">5-8 Orang</div>
+                    <div class="sub">Grand Table</div>
+                  </div>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="guestCount" value="10+">
+                  <div class="box">
+                    <div class="title">10+ Orang</div>
+                    <div class="sub">Private Salon</div>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-row cols-2">
+              <div class="form-group">
+                <label for="reserveDate">Tanggal Kunjungan</label>
+                <input type="date" id="reserveDate" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label for="reserveSession">Waktu / Sesi Kunjungan</label>
+                <select id="reserveSession" class="form-control select" required>
+                  <option value="">Pilih Sesi Jamuan</option>
+                  <option value="petit-dejeuner">Petit Déjeuner (08.00 - 11.00)</option>
+                  <option value="dejeuner">Déjeuner / Lunch (11.30 - 14.00)</option>
+                  <option value="salon-du-the">Salon du Thé / Tea Time (14.30 - 17.30)</option>
+                  <option value="diner">Le Dîner / Dinner (18.00 - 21.00)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="form-step">
+            <div class="head">
+              <span class="num">3</span>
+              <h3>Preferensi Suasana &amp; Area</h3>
+            </div>
+            <div class="area-group">
+              <label class="area-card">
+                <input type="radio" name="areaPreference" value="indoor" checked>
+                <div class="box">
+                  <div class="head">
+                    <span class="material-symbols-outlined">ac_unit</span>
+                    <span class="title">Vintage Salon</span>
+                  </div>
+                  <p>Indoor sejuk ber-AC, non-smoking, nuansa bistro klasik.</p>
+                </div>
+              </label>
+              <label class="area-card">
+                <input type="radio" name="areaPreference" value="courtyard">
+                <div class="box">
+                  <div class="head">
+                    <span class="material-symbols-outlined">yard</span>
+                    <span class="title">Courtyard Teras</span>
+                  </div>
+                  <p>Teras luar berpohon rindang dan angin alami santai.</p>
+                </div>
+              </label>
+              <label class="area-card">
+                <input type="radio" name="areaPreference" value="vip">
+                <div class="box">
+                  <div class="head">
+                    <span class="material-symbols-outlined">meeting_room</span>
+                    <span class="title">VIP Salon Privé</span>
+                  </div>
+                  <p>Ruang kedap eksklusif untuk acara spesial keluarga / bisnis.</p>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="form-step">
+            <div class="head">
+              <span class="num">4</span>
+              <h3>Catatan &amp; Permintaan Khusus</h3>
+            </div>
+            <textarea class="form-control textarea" rows="3" placeholder="Sebutkan jika ada perayaan khusus (ulang tahun/anniversary), preferensi diet tertentu (gluten-free viennoiserie, vegan), atau permintaan meja sudut/dekat jendela..."></textarea>
+          </div>
+
+          <div style="padding-top:8px; margin-top:24px; border-top:1px solid rgba(217,193,193,.5);">
+            <button type="submit" class="btn btn-primary btn-block" style="border-radius:var(--radius-lg); padding:16px 32px;">
+              <span>Konfirmasi &amp; Kirim Reservasi</span>
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </button>
+            <p style="text-align:center; font-size:12px; color:var(--on-surface-variant); margin-top:12px; display:flex; align-items:center; justify-content:center; gap:6px;">
+              <span class="material-symbols-outlined icon-sm" style="color:var(--secondary);">chat</span>
+              Tim concierge kami akan mengirimkan konfirmasi via WhatsApp dalam 1-2 jam.
+            </p>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+
+    <!-- Perks -->
+    <section class="perks-section">
+      <div class="section-head" style="margin-bottom:32px;">
+        <h2 style="color:var(--primary); font-size:26px;">Kebijakan Reservasi &amp; Kenyamanan Anda</h2>
+        <p style="color:var(--on-surface-variant); max-width:560px; margin-inline:auto; margin-top:8px;">Kami mengutamakan ketenangan dan kemudahan perjalanan santap Anda di Le Montclair.</p>
+      </div>
+      <div class="perks-grid">
+        <div class="perk-card">
+          <div>
+            <div class="icon"><span class="material-symbols-outlined icon-lg">event_repeat</span></div>
+            <h3>Fleksibilitas Reschedule</h3>
+            <p>Rencana berubah mendadak? Anda dapat mengatur ulang jadwal jamuan tanpa penalti hingga 3 jam sebelum waktu kunjungan yang tertera.</p>
+          </div>
+          <div class="foot">Bebas repot via WhatsApp Concierge</div>
+        </div>
+        <div class="perk-card">
+          <div>
+            <div class="icon"><span class="material-symbols-outlined icon-lg">local_parking</span></div>
+            <h3>Free Valet Parking</h3>
+            <p>Nikmati fasilitas valet parkir cuma-cuma khusus tamu reservasi saat tiba di lobi pintu gerbang Le Montclair Café tanpa perlu antre mencari tempat.</p>
+          </div>
+          <div class="foot">Tersedia staf penerima khusus</div>
+        </div>
+        <div class="perk-card">
+          <div>
+            <div class="icon"><span class="material-symbols-outlined icon-lg">cake</span></div>
+            <h3>Complimentary Petit Four</h3>
+            <p>Sajian kudapan artisan mini gratis buatan pastry chef kami sebagai sambutan hangat pada tiap reservasi jamuan teh sore &amp; le dîner malam.</p>
+          </div>
+          <div class="foot">L'hospitalité à la Française</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <h2>Le Montclair Café</h2>
+        <p>© 2024 Le Montclair Café. L'art de Vivre — seni menikmati hidup dengan elegansi. All rights reserved.</p>
+      </div>
+      <div class="footer-links">
+        <span>Jl. Prawirotaman No. 28, Yogyakarta</span>
+        <span>Jam: 08.00 - 21.00 WIB</span>
+        <a href="https://wa.me/6281234567890">WhatsApp: +62 812-3456-7890</a>
+        <a href="https://instagram.com/lemontclair.cafe">Instagram: @lemontclair.cafe</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
